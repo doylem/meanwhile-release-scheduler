@@ -1,0 +1,41 @@
+{
+  "requestId": "29619c60-e55c-4bd2-9c50-fd6ec2650ba4",
+  "completedAt": "2026-12-06T22:41:19.082Z",
+  "ok": true,
+  "catalogueNumber": "MW097",
+  "folderFound": true,
+  "folderPath": "/- MEANWHILE/Releases - Meanwhile/MW097 - Mike Rish - Foundation EP",
+  "categories": {
+    "masters": {
+      "found": true,
+      "fileCount": 3
+    },
+    "artwork": {
+      "found": true,
+      "fileCount": 6
+    },
+    "videos": {
+      "found": false,
+      "fileCount": 0
+    },
+    "assets": {
+      "found": true,
+      "fileCount": 2
+    },
+    "premasters": {
+      "found": true,
+      "fileCount": 3
+    },
+    "remixPacks": {
+      "found": false,
+      "fileCount": 0
+    }
+  },
+  "coverArtUrl": "https://www.dropbox.com/scl/fi/fhavaggsfgu45c0jm1e3k/Meanwhile-Release-Cover.jpg?rlkey=uvycbo7t55nyg6hnnfuxs49ah&raw=1",
+  "sharedLinks": {
+    "masters": "https://www.dropbox.com/scl/fo/wbu89g9k8m3utm4h0yst1/AKuTpwJhGpDS8ozfLSDj8xM?rlkey=370lsnvof6fyg2h4vqw2xd1ov&dl=0",
+    "artwork": "https://www.dropbox.com/scl/fo/ljitz44t6aot84xk958b6/ALavhRr9gUa6xiFcdZ6cHpo?rlkey=2kjntjinqpts0ret5bogrkl5e&dl=0",
+    "assets": "https://www.dropbox.com/scl/fo/j295sbb30b9emb30eo41l/AOu1lAzdS88wQmDWGfmoPhw?rlkey=zrv12ehxx7pmdafofvef6excv&dl=0",
+    "premasters": "https://www.dropbox.com/scl/fo/lmz048pl1t2vn21jscpyj/AKejE4HAH-je-YxnEPrJ6pg?rlkey=xdidw196tdcsezo8rdg6phv6m&dl=0"
+  }
+}
