@@ -1,0 +1,41 @@
+{
+  "requestId": "034ea87c-176a-4792-9e72-59772dcfb853",
+  "completedAt": "2026-12-10T10:02:11.119Z",
+  "ok": true,
+  "catalogueNumber": "MWH027",
+  "folderFound": true,
+  "folderPath": "/- MEANWHILE/Releases - Horizons/MWH027 - Fabreeka - Arzoopa_Merzouna",
+  "categories": {
+    "masters": {
+      "found": true,
+      "fileCount": 2
+    },
+    "artwork": {
+      "found": true,
+      "fileCount": 5
+    },
+    "videos": {
+      "found": false,
+      "fileCount": 0
+    },
+    "assets": {
+      "found": true,
+      "fileCount": 1
+    },
+    "premasters": {
+      "found": true,
+      "fileCount": 2
+    },
+    "remixPacks": {
+      "found": false,
+      "fileCount": 0
+    }
+  },
+  "coverArtUrl": "https://www.dropbox.com/scl/fi/r0nipar5yms0z2ktgfpzl/MWH-Release-Cover-Square.jpg?rlkey=dlq5d5fsnb9bt6csrbyhvk9fh&raw=1",
+  "sharedLinks": {
+    "masters": "https://www.dropbox.com/scl/fo/f1rrf99a09g5m8f0lnshk/ANL-O2SNRE5w4I6oPpZ4r90?rlkey=xjslnm53wndsltu7p15c75wf3&dl=0",
+    "artwork": "https://www.dropbox.com/scl/fo/q07t3k5vknsxmg7vit4g2/AP41sxZ0pT9FBFKTAh0Zjc0?rlkey=pbkmysefpyx62b4tsuhrrgnr7&dl=0",
+    "assets": "https://www.dropbox.com/scl/fo/gnmjtb4pvkx8cq0k83fiv/AEQ51-W0vLWGxY3wqZGZ98Q?rlkey=7ixrad7dqyom0j449idu1e9d6&dl=0",
+    "premasters": "https://www.dropbox.com/scl/fo/0s56lxy5syzybtq8c2wnz/AA5BbvMg00PU0ZawI5qkzY4?rlkey=usiwbcn91cqhb1qfybc0yar32&dl=0"
+  }
+}
