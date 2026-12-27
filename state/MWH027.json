@@ -8,5 +8,8 @@
   "dropbox": {
     "checkedAt": "2026-12-10T10:02:11.120Z",
     "folderFound": true
-  }
+  },
+  "completedTasks": [
+    "prepare-masters"
+  ]
 }
