@@ -91,8 +91,8 @@ Releases have two parallel state tracks:
 - `/release/[id]` — release detail view (`src/components/ReleaseDetail.tsx`).
 
 **Components** (`src/components/`):
-- `PasswordGate.tsx` — simple shared-secret gate. Not real auth — password is in the
-  bundle. See README for upgrade options (Cloudflare Access or Clerk recommended).
+- `PasswordGate.tsx` — simple shared-secret gate. Not real auth — compares a SHA-256 of
+  the entry against the hash baked into the bundle (from `APP_PASSWORD` via `next.config.js`). See README for upgrade options (Cloudflare Access or Clerk recommended).
 - `GithubConnectGate.tsx` — PAT entry; stores token in `sessionStorage`.
 - `ReleaseForm.tsx` — form for entering release details.
 - `ReleasePreview.tsx` — previews the computed task schedule before scheduling.

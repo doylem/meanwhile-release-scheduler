@@ -8,11 +8,12 @@ export const GITHUB_OWNER = process.env.NEXT_PUBLIC_GITHUB_OWNER || '';
 export const GITHUB_REPO = process.env.NEXT_PUBLIC_GITHUB_REPO || '';
 
 /**
- * Optional light deterrent for the password gate (see components/PasswordGate.tsx).
- * This is NOT real security — it's baked into the public bundle like
- * everything else on a static site, so a determined visitor can read it.
- * The actual access control is the GitHub PAT required for every
- * privileged action (see components/GithubConnectGate.tsx and README
- * "Security model"). Leave NEXT_PUBLIC_APP_PASSWORD unset to disable the gate.
+ * SHA-256 (hex) of the access password, computed at build time in
+ * next.config.js from the non-public APP_PASSWORD env var. Only the hash is
+ * baked into the bundle, so with a long random passphrase it can't be
+ * recovered by reading the page source. This is still a deterrent gate, not
+ * real auth — the static pages themselves are public. The actual access
+ * control is the GitHub PAT (see components/GithubConnectGate.tsx and README
+ * "Security model"). Leave APP_PASSWORD unset to disable the gate.
  */
-export const APP_PASSWORD = process.env.NEXT_PUBLIC_APP_PASSWORD || '';
+export const APP_PASSWORD_HASH = process.env.NEXT_PUBLIC_APP_PASSWORD_HASH || '';

@@ -157,7 +157,7 @@ One OAuth client covers both APIs.
 | `DROPBOX_CLIENT_SECRET` | Dropbox app secret |
 | `DROPBOX_REFRESH_TOKEN` | Dropbox offline refresh token |
 | `DROPBOX_BASE_PATH` | Path containing your release folders, e.g. `/Releases` |
-| `APP_PASSWORD` | Optional: shown at the app's login screen as a light access gate |
+| `APP_PASSWORD` | Optional: password for the app's login screen. Only its SHA-256 is baked into the bundle, so use a long random passphrase (e.g. 6+ random words). Re-run the deploy workflow after changing it. |
 
 Calendar attendee emails (optional — leave blank to omit):
 
@@ -190,7 +190,7 @@ Each person using the app needs a fine-grained PAT:
 - **The browser never sees your API keys.** Google, Gmail, and Dropbox credentials live only in GitHub Secrets, accessible only to Actions runners.
 - **The PAT is the only browser-held credential.** It's scoped to one repo and can only trigger workflows and read/write the `results` branch.
 - The PAT is stored in `sessionStorage` (forgotten on tab close) unless the user ticks "Remember me" (localStorage).
-- `APP_PASSWORD` is a lightweight access deterrent, not real authentication. The PAT is the actual gate.
+- `APP_PASSWORD` is a lightweight access deterrent, not real authentication. Only its hash ships in the bundle (so a strong passphrase can't be read or practically brute-forced from the page source), but the static pages themselves are still public. The PAT is the actual gate.
 
 ---
 

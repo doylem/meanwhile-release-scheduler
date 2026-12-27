@@ -1,23 +1,24 @@
 import { useEffect, useState, type ReactNode } from 'react';
-import { APP_PASSWORD } from '../lib/clientConfig';
+import { APP_PASSWORD_HASH } from '../lib/clientConfig';
+import { sha256Hex } from '../lib/passwordHash';
 
 const SESSION_KEY = 'meanwhile-app-unlocked';
 
 export function PasswordGate({ children }: { children: ReactNode }) {
-  const [unlocked, setUnlocked] = useState(!APP_PASSWORD);
+  const [unlocked, setUnlocked] = useState(!APP_PASSWORD_HASH);
   const [entry, setEntry] = useState('');
   const [error, setError] = useState('');
 
   useEffect(() => {
-    if (!APP_PASSWORD) return;
+    if (!APP_PASSWORD_HASH) return;
     if (sessionStorage.getItem(SESSION_KEY) === 'true') setUnlocked(true);
   }, []);
 
   if (unlocked) return <>{children}</>;
 
-  function tryUnlock(e: React.FormEvent) {
+  async function tryUnlock(e: React.FormEvent) {
     e.preventDefault();
-    if (entry === APP_PASSWORD) {
+    if ((await sha256Hex(entry)) === APP_PASSWORD_HASH) {
       sessionStorage.setItem(SESSION_KEY, 'true');
       setUnlocked(true);
     } else {

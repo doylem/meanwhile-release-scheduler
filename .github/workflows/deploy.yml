@@ -32,7 +32,8 @@ jobs:
           REPO_NAME: ${{ github.event.repository.name }}
           NEXT_PUBLIC_GITHUB_OWNER: ${{ github.repository_owner }}
           NEXT_PUBLIC_GITHUB_REPO: ${{ github.event.repository.name }}
-          NEXT_PUBLIC_APP_PASSWORD: ${{ secrets.APP_PASSWORD }}
+          # Hashed in next.config.js; only the hash reaches the bundle.
+          APP_PASSWORD: ${{ secrets.APP_PASSWORD }}
         run: npm run build
 
       - name: Add .nojekyll
