@@ -10,6 +10,11 @@
     "folderFound": true
   },
   "completedTasks": [
-    "prepare-masters"
+    "prepare-masters",
+    "artwork-ideation",
+    "artwork-due",
+    "liner-notes-due",
+    "inflyte-upload",
+    "video-promos-due"
   ]
 }
